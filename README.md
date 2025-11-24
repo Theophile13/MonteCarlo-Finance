@@ -94,7 +94,7 @@ Follow these steps to run the simulation on your local machine.
 
 **1. Clone the repository** 
 ```bash
-git clone [https://github.com/Theophile13/MonteCarlo-Finance.git](https://github.com/Theophile13/MonteCarlo-Finance.git)
+git clone https://github.com/Theophile13/MonteCarlo-Finance.git
 cd MonteCarlo-Finance
 ```
 
